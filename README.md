@@ -7,9 +7,10 @@
 ## 🧰 Compétences
 
 - **Langages :** C, C++, Java, Python, PHP, SQL, TypeScript  
-- **Web :** HTML, CSS, Bootstrap, React, Spring Boot  
+- **Web :** HTML, CSS, Bootstrap, React, Spring Boot
+- **Sécurité :** OWAPS, Fail2ban, SSL/TLS, CIA
 - **Systèmes & Réseaux :** Linux, Windows, VLAN, STP, DNS, Apache  
-- **DevOps :** Git, Docker, Kubernetes  
+- **DevOps :** Git, Github, Gitlab, Docker, Kubernetes, Grafana, Prometheus, Loki
 - **Bases de données :** MySQL, PostgreSQL  
 - **Méthodes :** UML, Agile (Scrum, Kanban)  
 - **Outils :** IntelliJ, VS Code, Jupyter, Figma
@@ -98,7 +99,7 @@ Implémentation d’un shell Unix simplifié.
 
 ## 📚 Ce que j’apprends actuellement
 
-* Préparation de certificats
+* Préparation de certificats notamment the Google Cybersecurity Professional Certificate
 * Approfondissement Linux & réseaux
 * Amélioration de mes bonnes pratiques de développement
 
