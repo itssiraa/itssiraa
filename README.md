@@ -61,7 +61,7 @@ Mise en place d’un mini environnement SOC sous Ubuntu pour analyser les journa
 - Mise en place de seuils de détection et d’alertes (`WARNING` / `CRITICAL`)
 - Génération automatisée de rapports d’analyse
 - Versionnement du projet avec Git et GitHub
-- - Lien vers le repository [https://github.com/itssiraa/ProjetSuiviMedical]
+- - Lien vers le repository [https://github.com/itssiraa/mini-soc-linux-log-analysis]
 
 **Compétences :** Linux, Bash, analyse de logs, détection d’anomalies, SOC, Git/GitHub
 
