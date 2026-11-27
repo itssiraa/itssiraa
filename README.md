@@ -51,6 +51,22 @@ Mise en place d’un mini environnement SOC sous Ubuntu pour analyser les journa
 
 ---
 
+### 🐚 Shell minimaliste en C
+📅 Mai 2025  
+
+Implémentation d’un shell Unix simplifié.
+
+**Points clés :**
+- Parsing des commandes et gestion des arguments  
+- Appels système : `fork()`, `exec()`, `wait()`  
+- Redirections (`>`, `<`, `>>`) et pipes (`|`)  
+- Commandes internes (cd, exit, env)
+- Lien vers repository [https://github.com/itssiraa/Shell-minimaliste]
+
+**Compétences :** Programmation système, Linux, C, gestion des processus  
+
+---
+
 ### 🎮 Plateforme de distribution de jeux (Architecture microservices – Java)
 📅 Janvier 2026  
 Plateforme inspirée de Steam permettant la gestion et la distribution de jeux vidéo.
@@ -83,21 +99,7 @@ Application web complète avec backend, frontend et base de données.
 
 ---
 
-### 🐚 Shell minimaliste en C
-📅 Mai 2025  
 
-Implémentation d’un shell Unix simplifié.
-
-**Points clés :**
-- Parsing des commandes et gestion des arguments  
-- Appels système : `fork()`, `exec()`, `wait()`  
-- Redirections (`>`, `<`, `>>`) et pipes (`|`)  
-- Commandes internes (cd, exit, env)
-- Lien vers repository [https://github.com/itssiraa/Shell-minimaliste]
-
-**Compétences :** Programmation système, Linux, C, gestion des processus  
-
----
 
 ## 📚 Ce que j’apprends actuellement
 
