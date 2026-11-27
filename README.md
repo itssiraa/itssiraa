@@ -1,6 +1,6 @@
 # 👋 Salut, moi c’est Sira
 
-🎓 Étudiante en ingénierie en informatique<br>💻 Intéressée par l'administration des systèmes et réseaux, la cybersécurité, le cloud <br>🚀 Objectif actuel : monter en compétences et décrocher une alternance en informatique
+🎓 Étudiante en ingénierie en informatique<br>💻 Intéressée par  la cybersécurité, l'administration des systèmes, le cloud <br>🚀 Objectif actuel : trouver un stage de fin d'études de 6 mois en cybersécurité / administration système / DevSecOps
 
 ---
 
@@ -10,29 +10,13 @@
 - **Web :** HTML, CSS, Bootstrap, React, Spring Boot
 - **Sécurité :** OWAPS, Fail2ban, SSL/TLS, CIA
 - **Systèmes & Réseaux :** Linux, Windows, VLAN, STP, DNS, Apache  
-- **DevOps :** Git, Github, Gitlab, Docker, Kubernetes, Grafana, Prometheus, Loki
+- **DevOps :** Git, Github, Gitlab, Docker, Grafana, Prometheus, Loki
 - **Bases de données :** MySQL, PostgreSQL  
 - **Méthodes :** UML, Agile (Scrum, Kanban)  
 - **Outils :** IntelliJ, VS Code, Jupyter, Figma
 ---
 
 ## 📂 Projets principaux
-
-### 🎮 Plateforme de distribution de jeux (Architecture microservices – Java)
-📅 Janvier 2026  
-Plateforme inspirée de Steam permettant la gestion et la distribution de jeux vidéo.
-
-**Points clés :**
-- Architecture microservices en Java  
-- Communication asynchrone avec Kafka / Kafka Streams  
-- Gestion d’événements en temps réel (activité joueurs, crashs, patchs, DLC)  
-- API REST et logique métier  
-- Tests et système de logs pour le suivi des services
-- Lien vers le repository [https://github.com/itssiraa/Projet_Plateforme_Jeux_Video]
-
-**Compétences :** Microservices, Event-driven architecture, Java, Kafka, API REST  
-
----
 
 ### 🔐 Sécurité des systèmes
 📅 Janvier 2026  
@@ -50,18 +34,36 @@ Mise en œuvre de mécanismes de sécurité applicative et réseau.
 
 ---
 
-### 🃏 Jeu Hero Realms – C++
-📅 Novembre 2025  
-
-Développement d’un jeu en programmation orientée objet.
+### 🎮 Plateforme de distribution de jeux (Architecture microservices – Java)
+📅 Janvier 2026  
+Plateforme inspirée de Steam permettant la gestion et la distribution de jeux vidéo.
 
 **Points clés :**
-- Modélisation UML (diagramme de classes)  
-- Implémentation des principes POO : héritage, polymorphisme, encapsulation  
-- Architecture modulaire
-- Lien vers le repository [https://github.com/itssiraa/Hero-Realms]
+- Architecture microservices en Java  
+- Communication asynchrone avec Kafka / Kafka Streams  
+- Gestion d’événements en temps réel (activité joueurs, crashs, patchs, DLC)  
+- API REST et logique métier  
+- Tests et système de logs pour le suivi des services
+- Lien vers le repository [https://github.com/itssiraa/Projet_Plateforme_Jeux_Video]
 
-**Compétences :** C++, conception logicielle, UML  
+**Compétences :** Microservices, Event-driven architecture, Java, Kafka, API REST  
+
+---
+
+### 🛡️ Mini SOC Lab – Analyse de logs Linux et détection d’incidents
+📅 Projet personnel
+
+Mise en place d’un mini environnement SOC sous Ubuntu pour analyser les journaux d’authentification Linux et détecter des activités potentiellement suspectes.
+
+**Points clés :**
+- Analyse des logs Linux (`auth.log`)
+- Développement d’un script Bash pour automatiser l’analyse des sessions privilégiées (`sudo`, `pkexec`, `cron`)
+- Mise en place de seuils de détection et d’alertes (`WARNING` / `CRITICAL`)
+- Génération automatisée de rapports d’analyse
+- Versionnement du projet avec Git et GitHub
+- - Lien vers le repository [https://github.com/itssiraa/ProjetSuiviMedical]
+
+**Compétences :** Linux, Bash, analyse de logs, détection d’anomalies, SOC, Git/GitHub
 
 ---
 
@@ -101,6 +103,7 @@ Implémentation d’un shell Unix simplifié.
 
 * Préparation de certificats notamment the Google Cybersecurity Professional Certificate
 * Approfondissement Linux & réseaux
+* renforcement des connaissances en cybersécurité avec des projets personnels 
 * Amélioration de mes bonnes pratiques de développement
 
 ---
