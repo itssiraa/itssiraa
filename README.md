@@ -34,22 +34,6 @@ Mise en œuvre de mécanismes de sécurité applicative et réseau.
 
 ---
 
-### 🎮 Plateforme de distribution de jeux (Architecture microservices – Java)
-📅 Janvier 2026  
-Plateforme inspirée de Steam permettant la gestion et la distribution de jeux vidéo.
-
-**Points clés :**
-- Architecture microservices en Java  
-- Communication asynchrone avec Kafka / Kafka Streams  
-- Gestion d’événements en temps réel (activité joueurs, crashs, patchs, DLC)  
-- API REST et logique métier  
-- Tests et système de logs pour le suivi des services
-- Lien vers le repository [https://github.com/itssiraa/Projet_Plateforme_Jeux_Video]
-
-**Compétences :** Microservices, Event-driven architecture, Java, Kafka, API REST  
-
----
-
 ### 🛡️ Mini SOC Lab – Analyse de logs Linux et détection d’incidents
 📅 Projet personnel
 
@@ -64,6 +48,22 @@ Mise en place d’un mini environnement SOC sous Ubuntu pour analyser les journa
 - - Lien vers le repository [https://github.com/itssiraa/mini-soc-linux-log-analysis]
 
 **Compétences :** Linux, Bash, analyse de logs, détection d’anomalies, SOC, Git/GitHub
+
+---
+
+### 🎮 Plateforme de distribution de jeux (Architecture microservices – Java)
+📅 Janvier 2026  
+Plateforme inspirée de Steam permettant la gestion et la distribution de jeux vidéo.
+
+**Points clés :**
+- Architecture microservices en Java  
+- Communication asynchrone avec Kafka / Kafka Streams  
+- Gestion d’événements en temps réel (activité joueurs, crashs, patchs, DLC)  
+- API REST et logique métier  
+- Tests et système de logs pour le suivi des services
+- Lien vers le repository [https://github.com/itssiraa/Projet_Plateforme_Jeux_Video]
+
+**Compétences :** Microservices, Event-driven architecture, Java, Kafka, API REST  
 
 ---
 
